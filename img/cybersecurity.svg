@@ -1,0 +1,59 @@
+<svg version="1.1" id="HaxorAI_Lock" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250px" height="250px" viewBox="0 0 200 200" xml:space="preserve">
+
+    <!-- Definisi warna lubang kunci -->
+    <defs>
+        <linearGradient id="keyholeShade"
+                        x1="100" y1="130"
+                        x2="100" y2="165"
+                        gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#182538"/>
+            <stop offset="1" stop-color="#080d15"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background Persegi -->
+    <rect x="0" y="0" width="200" height="200" fill="transparent" rx="20" />
+
+    <!-- Handle Gembok -->
+    <path d="M66.1,128.1V59.9c0-18.4,14.9-33.3,33.3-33.3s33.3,14.9,33.3,33.3v36.8"
+          style="fill:none; stroke:whitesmoke; stroke-width:14; stroke-linecap:round; stroke-linejoin:round; stroke-miterlimit:10;" />
+
+    <!-- Body Gembok -->
+    <g id="lock-body" style="transform: translateY(-22px); transition: transform 0.3s ease-in-out;">
+
+        <rect x="59" y="117.5" width="14.5" height="4.7"
+              style="opacity:0.6; fill:grey;" />
+
+        <path d="M49.8,175.7c0,3.9,3.1,7,7,7H142c3.8,0,7-3.1,7-7v-48.3c0-3.8-3.2-7-7-7H56.8c-3.9,0-7,3.2-7,7V175.7z"
+              style="fill:hsl(217, 83%, 50%);" />
+
+        <!-- Ikon Lubang Kunci -->
+        <g id="network" style="transition: transform 0.3s ease-in-out;">
+
+            <!-- Posisi tengah dan ukuran ikon -->
+            <g transform="translate(100 149) scale(0.72) translate(-100 -136)">
+
+                <!-- Kepala bulat dan batang lubang kunci -->
+                <path d="M100 112
+                         C91.7 112 85 118.7 85 127
+                         C85 133 88.5 138.1 93.5 140.5
+                         L90.5 157
+                         Q90 160 93 160H107
+                         Q110 160 109.5 157
+                         L106.5 140.5
+                         C111.5 138.1 115 133 115 127
+                         C115 118.7 108.3 112 100 112Z"
+                      fill="url(#keyholeShade)" />
+
+                <!-- Highlight lubang kunci -->
+                <path d="M95 119
+                         C92.5 121 91.5 124 92 127"
+                      stroke="#52647b"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      opacity=".8" />
+
+            </g>
+        </g>
+    </g>
+</svg>
